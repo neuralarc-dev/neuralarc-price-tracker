@@ -1,0 +1,7 @@
+# Neural Arc Price Tracker — Python dependencies
+# Install all at once with:
+#   pip install -r requirements.txt
+
+requests
+beautifulsoup4
+openpyxl

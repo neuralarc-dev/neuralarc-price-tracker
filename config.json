@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "name": "2",
+      "url": "3",
+      "target": 4.0
+    }
+  ],
+  "email": {
+    "sender": "",
+    "password": "",
+    "receiver": ""
+  }
+}
